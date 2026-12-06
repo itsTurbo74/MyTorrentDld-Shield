@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.ico
+*.zip
+.mytorrentdld_shield_state/
+.utorrent_python_state/
